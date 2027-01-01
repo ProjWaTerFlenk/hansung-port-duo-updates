@@ -2,7 +2,7 @@
 
 한성기업 OpenVPN 운영(PRD)과 개발(DEV)을 Windows에서 동시에 연결합니다. 이 저장소는 기존 VPN온 0.3.x에서 전환한 사용자를 위한 한성포트듀오 전용 업데이트 채널입니다. 범용 VPN온 1.0.0은 별도 제품입니다.
 
-**[전환 및 업데이트 파일](https://github.com/ProjWaTerFlenk/vpnon-updates/releases/latest/download/VPNON-Setup.exe)** · [변경 내역 및 파일 검증값](https://github.com/ProjWaTerFlenk/vpnon-updates/releases/latest)
+**[전환 및 업데이트 파일](https://github.com/ProjWaTerFlenk/hansung-port-duo-updates/releases/latest/download/VPNON-Setup.exe)** · [변경 내역 및 파일 검증값](https://github.com/ProjWaTerFlenk/hansung-port-duo-updates/releases/latest)
 
 ## 어떤 파일을 사용하나요?
 
