@@ -1,5 +1,11 @@
 # 한성포트듀오
 
+**필수 준비 · Windows용 OpenVPN Connect를 설치하고 한성기업 PRD·DEV 인증서 프로필을 등록하세요.**
+
+- [OpenVPN Connect 공식 다운로드](https://openvpn.net/client/)에서 Windows용 앱을 설치하세요. 이미 설치한 경우 다시 설치하지 않아도 됩니다.
+- 회사에서 받은 본인용 운영·개발 프로필(.ovpn)을 각각 OpenVPN Connect에 가져오세요. 프로필과 개인키 암호는 다른 사람에게 보내지 마세요.
+- 등록이 끝나면 한성포트듀오에서 연결하세요. OpenVPN Connect를 삭제하지 마세요. OpenVPN Connect에서 별도로 연결할 필요는 없습니다.
+
 한성기업 OpenVPN 운영(PRD)과 개발(DEV)을 Windows에서 동시에 연결합니다. 이 저장소는 기존 VPN온 0.3.x에서 전환한 사용자를 위한 한성포트듀오 전용 업데이트 채널입니다. 범용 VPN온 1.0.0은 별도 제품입니다.
 
 **[전환 및 업데이트 파일](https://github.com/ProjWaTerFlenk/hansung-port-duo-updates/releases/latest/download/VPNON-Setup.exe)** · [변경 내역 및 파일 검증값](https://github.com/ProjWaTerFlenk/hansung-port-duo-updates/releases/latest)
@@ -27,10 +33,3 @@
 - 운영 또는 개발의 연결을 누르거나 둘 다 연결을 선택하고 각 암호를 직접 입력하세요. 게이트웨이와 VPN IP, 연결 시간과 메모리를 확인할 수 있습니다.
 - 전체 앱 연결을 켜면 관리자 승인 후 전용 어댑터와 내부 경로를 준비합니다. 브라우저와 DB 도구 등에서 기존 내부 주소를 사용할 수 있습니다. 두 경로가 겹치면 DEV가 우선입니다. DEV가 끊어지면 해당 중복 주소의 전송을 보류합니다.
 - 전체 앱 연결을 끄기 전에는 사용 중인 업무를 먼저 저장하세요. 창 닫기는 트레이로 숨기며 완전 종료 시 연결을 해제합니다.
-
-**필수 준비 · Windows용 OpenVPN Connect를 설치하고 한성기업 PRD·DEV 인증서 프로필을 등록하세요.**
-
-- [OpenVPN Connect 공식 다운로드](https://openvpn.net/client/)에서 Windows용 앱을 설치하세요. 이미 설치한 경우 다시 설치하지 않아도 됩니다.
-- 회사에서 받은 본인용 운영·개발 프로필(.ovpn)을 각각 OpenVPN Connect에 가져오세요. 프로필과 개인키 암호는 다른 사람에게 보내지 마세요.
-- 등록이 끝나면 한성포트듀오에서 연결하세요. OpenVPN Connect를 삭제하지 마세요. OpenVPN Connect에서 별도로 연결할 필요는 없습니다.
-
